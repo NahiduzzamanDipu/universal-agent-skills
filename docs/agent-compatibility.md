@@ -1,0 +1,5 @@
+# Agent compatibility
+
+All catalog entries use the open `SKILL.md` folder convention and are mapped to paths recorded in `registry/registry.json`. Path presence is not proof that a specific installed version of an agent will discover the skill. Agent skills can require tools, APIs, or proprietary software that the standard format does not provide.
+
+The adapter currently handles destination paths only. It does not translate slash commands, plugins, rules, MCP config, or agent-specific frontmatter. Path evidence was checked against the [Agent Skills format](https://agentskills.io/), [Codex skill guidance](https://developers.openai.com/blog/eval-skills), [GitHub Copilot skill locations](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills), [Google Antigravity skills docs](https://antigravity.google/docs/skills), and the [Vercel skills CLI agent definitions](https://github.com/vercel-labs/skills/blob/main/src/agents/definitions.ts) for the remaining adapters. Recheck official agent documentation when paths change.

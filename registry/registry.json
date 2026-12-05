@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "registry_version": "0.1.0",
+  "updated": "2026-12-05",
+  "skills": [
+    {
+      "id": "algorithmic-art",
+      "name": "Algorithmic Art",
+      "category": "image-design",
+      "description": "Create generative visual artwork with code, including parameterized compositions and interactive sketches.",
+      "source": {
+        "repository": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills",
+        "path": "skills/algorithmic-art",
+        "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "stars": 204442,
+        "stars_checked": "2026-12-05",
+        "license": "Apache-2.0",
+        "author": "Anthropic"
+      },
+      "agents": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "cursor",
+        "copilot",
+        "windsurf",
+        "gemini-cli",
+        "cline",
+        "roo-code"
+      ],
+      "installable": true,
+      "dependencies": [],
+      "token_efficiency": "medium",
+      "review_status": "verified",
+      "security_status": "manual-review",
+      "last_verified": "2026-12-05"
+    },
+    {
+      "id": "frontend-design",
+      "name": "Frontend Design",
+      "category": "ui-ux",
+      "description": "Design and implement distinctive, production-quality frontend interfaces with deliberate visual direction.",
+      "source": {
+        "repository": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills",
+        "path": "skills/frontend-design",
+        "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "stars": 204442,
+        "stars_checked": "2026-12-05",
+        "license": "Apache-2.0",
+        "author": "Anthropic"
+      },
+      "agents": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "cursor",
+        "copilot",
+        "windsurf",
+        "gemini-cli",
+        "cline",
+        "roo-code"
+      ],
+      "installable": true,
+      "dependencies": [],
+      "token_efficiency": "medium",
+      "review_status": "verified",
+      "security_status": "manual-review",
+      "last_verified": "2026-12-05"
+    },
+    {
+      "id": "mcp-builder",
+      "name": "MCP Builder",
+      "category": "automation",
+      "description": "Plan, implement, and validate Model Context Protocol servers with practical tool design guidance.",
+      "source": {
+        "repository": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills",
+        "path": "skills/mcp-builder",
+        "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "stars": 204442,
+        "stars_checked": "2026-12-05",
+        "license": "Apache-2.0",
+        "author": "Anthropic"
+      },
+      "agents": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "cursor",
+        "copilot",
+        "windsurf",
+        "gemini-cli",
+        "cline",
+        "roo-code"
+      ],
+      "installable": true,
+      "dependencies": [],
+      "token_efficiency": "medium",
+      "review_status": "verified",
+      "security_status": "manual-review",
+      "last_verified": "2026-12-05"
+    },
+    {
+      "id": "webapp-testing",
+      "name": "Web App Testing",
+      "category": "software-development",
+      "description": "Test local web applications through browser automation, inspect UI behavior, and diagnose failures.",
+      "source": {
+        "repository": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills",
+        "path": "skills/webapp-testing",
+        "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "stars": 204442,
+        "stars_checked": "2026-12-05",
+        "license": "Apache-2.0",
+        "author": "Anthropic"
+      },
+      "agents": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "cursor",
+        "copilot",
+        "windsurf",
+        "gemini-cli",
+        "cline",
+        "roo-code"
+      ],
+      "installable": true,
+      "dependencies": [],
+      "token_efficiency": "medium",
+      "review_status": "verified",
+      "security_status": "manual-review",
+      "last_verified": "2026-12-05"
+    },
+    {
+      "id": "skill-creator",
+      "name": "Skill Creator",
+      "category": "agent-development",
+      "description": "Create, structure, and improve Agent Skills with clear triggers, progressive loading, and validation.",
+      "source": {
+        "repository": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills",
+        "path": "skills/skill-creator",
+        "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "stars": 204442,
+        "stars_checked": "2026-12-05",
+        "license": "Apache-2.0",
+        "author": "Anthropic"
+      },
+      "agents": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "cursor",
+        "copilot",
+        "windsurf",
+        "gemini-cli",
+        "cline",
+        "roo-code"
+      ],
+      "installable": true,
+      "dependencies": [],
+      "token_efficiency": "medium",
+      "review_status": "verified",
+      "security_status": "manual-review",
+      "last_verified": "2026-12-05"
+    }
+  ],
+  "agents": {
+    "claude-code": {
+      "id": "claude-code",
+      "label": "Claude Code",
+      "project_path": "{project}/.claude/skills",
+      "global_path": "{home}/.claude/skills",
+      "detect_paths": [
+        "{home}/.claude"
+      ],
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "codex": {
+      "id": "codex",
+      "label": "OpenAI Codex",
+      "project_path": "{project}/.agents/skills",
+      "global_path": "{home}/.agents/skills",
+      "detect_paths": [
+        "{home}/.codex"
+      ],
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "antigravity": {
+      "id": "antigravity",
+      "label": "Google Antigravity",
+      "project_path": "{project}/.agents/skills",
+      "global_path": "{home}/.gemini/config/skills",
+      "detect_paths": [
+        "{home}/.gemini/antigravity"
+      ],
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "cursor": {
+      "id": "cursor",
+      "label": "Cursor",
+      "project_path": "{project}/.cursor/skills",
+      "global_path": "{home}/.cursor/skills",
+      "detect_paths": [
+        "{home}/.cursor"
+      ],
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "copilot": {
+      "id": "copilot",
+      "label": "GitHub Copilot",
+      "project_path": "{project}/.github/skills",
+      "global_path": "{home}/.copilot/skills",
+      "detect_paths": [
+        "{home}/.copilot"
+      ],
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "windsurf": {
+      "id": "windsurf",
+      "label": "Windsurf",
+      "project_path": "{project}/.windsurf/skills",
+      "global_path": "{home}/.codeium/windsurf/skills",
+      "detect_paths": [
+        "{home}/.codeium/windsurf"
+      ],
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "gemini-cli": {
+      "id": "gemini-cli",
+      "label": "Gemini CLI",
+      "project_path": "{project}/.agents/skills",
+      "global_path": "{home}/.gemini/skills",
+      "detect_paths": [
+        "{home}/.gemini"
+      ],
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "cline": {
+      "id": "cline",
+      "label": "Cline",
+      "project_path": "{project}/.agents/skills",
+      "global_path": "{home}/.agents/skills",
+      "detect_paths": [
+        "{home}/.cline"
+      ],
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "roo-code": {
+      "id": "roo-code",
+      "label": "Roo Code",
+      "project_path": "{project}/.roo/skills",
+      "global_path": "{home}/.roo/skills",
+      "detect_paths": [
+        "{home}/.roo"
+      ],
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    }
+  }
+}

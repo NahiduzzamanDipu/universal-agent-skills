@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {
+      "id": "software-development",
+      "name": "Software Development",
+      "subcategories": [
+        "python",
+        "django",
+        "fastapi",
+        "javascript",
+        "typescript",
+        "react",
+        "nextjs",
+        "nodejs",
+        "express",
+        "vue",
+        "angular",
+        "php",
+        "laravel",
+        "java",
+        "cpp",
+        "rust",
+        "go",
+        "flutter",
+        "react-native",
+        "database-engineering",
+        "api-development",
+        "testing",
+        "debugging",
+        "security"
+      ],
+      "skill_count": 1
+    },
+    {
+      "id": "ai-ml",
+      "name": "AI, ML & Deep Learning",
+      "subcategories": [
+        "machine-learning",
+        "deep-learning",
+        "computer-vision",
+        "nlp",
+        "llm-development",
+        "rag",
+        "ai-agents",
+        "model-training",
+        "model-deployment",
+        "pytorch",
+        "tensorflow",
+        "scikit-learn",
+        "hugging-face",
+        "mlops"
+      ],
+      "skill_count": 0
+    },
+    {
+      "id": "video-editing",
+      "name": "Video Editing & Media Production",
+      "subcategories": [
+        "ffmpeg",
+        "automated-video-editing",
+        "premiere-pro",
+        "davinci-resolve",
+        "after-effects",
+        "capcut",
+        "transcription",
+        "subtitles",
+        "audio-cleanup",
+        "resize-crop",
+        "social-video",
+        "youtube",
+        "thumbnails",
+        "motion-graphics",
+        "compression",
+        "batch-media"
+      ],
+      "skill_count": 0
+    },
+    {
+      "id": "image-design",
+      "name": "Image & Graphic Design",
+      "subcategories": [
+        "image-generation",
+        "image-editing",
+        "photoshop",
+        "illustrator",
+        "canva",
+        "svg",
+        "logos",
+        "infographics",
+        "ui-assets",
+        "image-optimization"
+      ],
+      "skill_count": 1
+    },
+    {
+      "id": "ui-ux",
+      "name": "UI/UX & Frontend Design",
+      "subcategories": [
+        "premium-ui",
+        "design-systems",
+        "responsive-design",
+        "accessibility",
+        "animation",
+        "framer-motion",
+        "tailwind-css",
+        "component-architecture",
+        "website-redesign",
+        "landing-page-optimization"
+      ],
+      "skill_count": 1
+    },
+    {
+      "id": "research-productivity",
+      "name": "Research & Productivity",
+      "subcategories": [
+        "deep-research",
+        "web-research",
+        "browser-automation",
+        "pdf",
+        "word-documents",
+        "excel",
+        "powerpoint",
+        "notion",
+        "documentation",
+        "knowledge-management"
+      ],
+      "skill_count": 0
+    },
+    {
+      "id": "automation",
+      "name": "Automation & DevOps",
+      "subcategories": [
+        "git-github",
+        "docker",
+        "kubernetes",
+        "ci-cd",
+        "linux",
+        "windows-automation",
+        "cloud-deployment",
+        "aws",
+        "azure",
+        "google-cloud",
+        "render",
+        "vercel",
+        "database-administration",
+        "mcp-servers"
+      ],
+      "skill_count": 1
+    },
+    {
+      "id": "business-content",
+      "name": "Business & Content",
+      "subcategories": [
+        "seo",
+        "marketing",
+        "copywriting",
+        "social-media",
+        "email-writing",
+        "business-analysis",
+        "startup-planning",
+        "customer-support",
+        "ecommerce",
+        "crm-automation"
+      ],
+      "skill_count": 0
+    },
+    {
+      "id": "agent-development",
+      "name": "Agent Development",
+      "subcategories": [
+        "agent-skills",
+        "mcp-servers",
+        "agent-workflows",
+        "token-efficiency"
+      ],
+      "skill_count": 1
+    }
+  ]
+}

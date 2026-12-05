@@ -1,0 +1,1 @@
+Search `registry/registry.json` first and load only the selected `SKILL.md` plus required references. Install with `python install.py --agent gemini-cli --skill <id>`. Gemini CLI's project adapter writes `.gemini/skills/`; Antigravity has a separate adapter and path. Review the preview, confirm the install, then verify with the agent's skill listing command where available.

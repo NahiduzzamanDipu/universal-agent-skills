@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "agents": {
+    "claude-code": {
+      "project_path": "{project}/.claude/skills",
+      "global_path": "{home}/.claude/skills",
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "codex": {
+      "project_path": "{project}/.agents/skills",
+      "global_path": "{home}/.agents/skills",
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "antigravity": {
+      "project_path": "{project}/.agents/skills",
+      "global_path": "{home}/.gemini/config/skills",
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "cursor": {
+      "project_path": "{project}/.cursor/skills",
+      "global_path": "{home}/.cursor/skills",
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "copilot": {
+      "project_path": "{project}/.github/skills",
+      "global_path": "{home}/.copilot/skills",
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "windsurf": {
+      "project_path": "{project}/.windsurf/skills",
+      "global_path": "{home}/.codeium/windsurf/skills",
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "gemini-cli": {
+      "project_path": "{project}/.agents/skills",
+      "global_path": "{home}/.gemini/skills",
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "cline": {
+      "project_path": "{project}/.agents/skills",
+      "global_path": "{home}/.agents/skills",
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    },
+    "roo-code": {
+      "project_path": "{project}/.roo/skills",
+      "global_path": "{home}/.roo/skills",
+      "skills": [
+        "algorithmic-art",
+        "frontend-design",
+        "mcp-builder",
+        "webapp-testing",
+        "skill-creator"
+      ]
+    }
+  }
+}

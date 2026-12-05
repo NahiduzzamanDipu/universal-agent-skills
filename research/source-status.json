@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-12-05T03:58:24.236140+00:00",
+  "sources": [
+    {
+      "repository": "anthropics/skills",
+      "pinned_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "current_default_branch_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "new_upstream_commit_available": false,
+      "stars": 204442,
+      "stars_checked": "2026-12-05",
+      "license_metadata": "UNKNOWN",
+      "archived": false,
+      "pushed_at": "2026-12-04T17:29:03Z",
+      "skills": [
+        {
+          "skill": "algorithmic-art",
+          "present_upstream": true,
+          "license_files_changed": false,
+          "license_file_count_pinned": 1,
+          "license_file_count_current": 1
+        },
+        {
+          "skill": "frontend-design",
+          "present_upstream": true,
+          "license_files_changed": false,
+          "license_file_count_pinned": 1,
+          "license_file_count_current": 1
+        },
+        {
+          "skill": "mcp-builder",
+          "present_upstream": true,
+          "license_files_changed": false,
+          "license_file_count_pinned": 1,
+          "license_file_count_current": 1
+        },
+        {
+          "skill": "webapp-testing",
+          "present_upstream": true,
+          "license_files_changed": false,
+          "license_file_count_pinned": 1,
+          "license_file_count_current": 1
+        },
+        {
+          "skill": "skill-creator",
+          "present_upstream": true,
+          "license_files_changed": false,
+          "license_file_count_pinned": 1,
+          "license_file_count_current": 1
+        }
+      ],
+      "review_required_before_update": true
+    }
+  ]
+}
