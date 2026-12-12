@@ -14,7 +14,7 @@ import urllib.error
 import urllib.request
 from urllib.parse import urlsplit
 from datetime import datetime, timezone
-from pathlib import Path, PurePosixPath
+from pathlib import Path, PurePosixPath, PureWindowsPath
 
 ROOT = Path(__file__).resolve().parent
 REGISTRY = ROOT / "registry" / "registry.json"
@@ -58,6 +58,30 @@ def request_bytes(url: str) -> bytes:
     return data
 
 
+def safe_relative_path(rel: str) -> PurePosixPath:
+    """Validate a skill-relative POSIX path against traversal and Windows escapes."""
+    if not rel or "\x00" in rel or "\\" in rel:
+        raise ValueError(f"Unsafe relative path: {rel!r}")
+    segments = rel.split("/")
+    if any(seg in ("", ".", "..") or ":" in seg for seg in segments):
+        raise ValueError(f"Unsafe relative path: {rel!r}")
+    parsed = PurePosixPath(*segments)
+    win = PureWindowsPath(rel)
+    if parsed.is_absolute() or win.is_absolute() or win.drive or win.root or ".." in parsed.parts or ".." in win.parts:
+        raise ValueError(f"Unsafe relative path: {rel!r}")
+    return parsed
+
+
+def resolve_dest_path(dest: Path, rel: str) -> Path:
+    """Resolve a validated relative path inside dest and verify confinement."""
+    parsed = safe_relative_path(rel)
+    root = dest.resolve()
+    out = root.joinpath(*parsed.parts).resolve()
+    if out == root or not out.is_relative_to(root):
+        raise ValueError(f"Path escapes destination directory: {rel!r}")
+    return out
+
+
 def fetch_skill(item: dict) -> dict[str, bytes]:
     src = item["source"]
     if not re.fullmatch(r"[0-9a-f]{40}", src["commit"]):
@@ -71,9 +95,10 @@ def fetch_skill(item: dict) -> dict[str, bytes]:
         if not path.startswith(prefix) or entry.get("type") != "blob":
             continue
         rel = path[len(prefix):]
-        parsed = PurePosixPath(rel)
-        if not rel or parsed.is_absolute() or ".." in parsed.parts:
-            raise ValueError(f"Unsafe source path in {src['repository']}: {path}")
+        try:
+            safe_relative_path(rel)
+        except ValueError as exc:
+            raise ValueError(f"Unsafe source path in {src['repository']}: {path}") from exc
         if entry.get("size", 0) > MAX_FILE:
             raise ValueError(f"Remote file too large: {path}")
         if len(files) >= MAX_FILES:
@@ -234,7 +259,7 @@ def main() -> int:
             dest.mkdir()
             file_hashes = {}
             for rel, content in files.items():
-                out = dest.joinpath(*PurePosixPath(rel).parts)
+                out = resolve_dest_path(dest, rel)
                 out.parent.mkdir(parents=True, exist_ok=True)
                 out.write_bytes(content)
                 file_hashes[rel] = hashlib.sha256(content).hexdigest()
